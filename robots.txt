@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://opticaipe.com.br/sitemap.xml
+Sitemap: https://opticaipesjbv.com.br/sitemap.xml
